@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+api_agroecologia/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# IDEs
+.vscode/
+.idea/
+
+# Local Gemini/AI files
+.gemini/
+scratch/
+artifacts/
+
+# OS
+.DS_Store
+Thumbs.db
